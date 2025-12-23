@@ -42,6 +42,7 @@ This document tracks the learning path and examples for consolidating knowledge 
 - `05_langgraph/simple_graph.py`: A basic state machine.
 - `05_langgraph/multi_agent_supervisor.py`: Multi-agent collaboration using a Supervisor pattern.
 - `05_langgraph/visualize_graph.py`: Example of how to visualize LangGraph graphs.
+- `05_langgraph/persistence_example.py`: Saving state across sessions using MemorySaver.
 
 ### Multimodal
 
