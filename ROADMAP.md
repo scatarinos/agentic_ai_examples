@@ -54,6 +54,10 @@ This document tracks the learning path and examples for consolidating knowledge 
 - `07_deployment/Dockerfile`: Containerizing the agent application.
 - `07_deployment/docker-compose.yml`: Orchestrating the deployment.
 
+### Evaluation
+
+- `08_evaluation/ragas_eval.py`: RAG evaluation using RAGAS metrics.
+
 ### Multimodal
 
 - `06_multimodal/basic_vision.py`: Basic image description using GPT-4o-mini.
