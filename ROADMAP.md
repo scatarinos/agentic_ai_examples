@@ -57,6 +57,7 @@ This document tracks the learning path and examples for consolidating knowledge 
 ### Evaluation
 
 - `08_evaluation/ragas_eval.py`: RAG evaluation using RAGAS metrics.
+- `08_evaluation/langsmith_example.py`: Tracing and evaluation with LangSmith.
 
 ### Multimodal
 
