@@ -75,6 +75,10 @@ This document tracks the learning path and examples for consolidating knowledge 
 - `10_prompt_engineering/few_shot.py`: Providing examples for better performance.
 - `10_prompt_engineering/dspy_example.py`: Programmatic prompt optimization with DSPy.
 
+### End-to-End Application
+
+- `11_end_to_end_app/app.py`: AI Research & Content Assistant with Gradio UI.
+
 ### Multimodal
 
 - `06_multimodal/basic_vision.py`: Basic image description using GPT-4o-mini.
