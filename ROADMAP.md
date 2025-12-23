@@ -43,6 +43,8 @@ This document tracks the learning path and examples for consolidating knowledge 
 - `05_langgraph/multi_agent_supervisor.py`: Multi-agent collaboration using a Supervisor pattern.
 - `05_langgraph/visualize_graph.py`: Example of how to visualize LangGraph graphs.
 - `05_langgraph/persistence_example.py`: Saving state across sessions using MemorySaver.
+- `05_langgraph/human_in_the_loop.py`: Interrupting the graph for user approval.
+- `05_langgraph/custom_reducers.py`: [IN PROGRESS] Complex state management with custom reducers.
 
 ### Multimodal
 
