@@ -69,6 +69,12 @@ This document tracks the learning path and examples for consolidating knowledge 
 - `09_fine_tuning/prepare_data.py`: Preparing datasets for fine-tuning.
 - `09_fine_tuning/manage_job.py`: Starting and monitoring fine-tuning jobs.
 
+### Advanced Prompt Engineering
+
+- `10_prompt_engineering/chain_of_thought.py`: Explicit reasoning steps.
+- `10_prompt_engineering/few_shot.py`: Providing examples for better performance.
+- `10_prompt_engineering/dspy_example.py`: Programmatic prompt optimization with DSPy.
+
 ### Multimodal
 
 - `06_multimodal/basic_vision.py`: Basic image description using GPT-4o-mini.

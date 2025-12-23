@@ -17,3 +17,4 @@ datasets>=2.14.0
 langsmith>=0.1.0
 rank_bm25>=0.2.2
 networkx>=3.0
+dspy-ai>=2.4.0
