@@ -79,6 +79,11 @@ This document tracks the learning path and examples for consolidating knowledge 
 
 - `11_end_to_end_app/app.py`: AI Research & Content Assistant with Gradio UI.
 
+### Multi-Agent Frameworks
+
+- `12_crewai/crew_example.py`: Sequential agent workflow with CrewAI.
+- `13_autogen/autogen_example.py`: Conversational agent interaction with AutoGen.
+
 ### Multimodal
 
 - `06_multimodal/basic_vision.py`: Basic image description using GPT-4o-mini.
