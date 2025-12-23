@@ -33,7 +33,7 @@ This repository is a comprehensive collection of examples and patterns for build
 1. **Clone the repository**:
 
    ```bash
-   git clone https://github.com/<your-username>/agentic_ai_examples.git
+   git clone https://github.com/scatarinos/agentic_ai_examples.git
    cd agentic_ai_examples
    ```
 
