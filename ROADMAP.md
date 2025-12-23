@@ -59,6 +59,11 @@ This document tracks the learning path and examples for consolidating knowledge 
 - `08_evaluation/ragas_eval.py`: RAG evaluation using RAGAS metrics.
 - `08_evaluation/langsmith_example.py`: Tracing and evaluation with LangSmith.
 
+### Advanced RAG
+
+- `02_rag_basics/hybrid_search.py`: Combining vector and keyword search.
+- `02_rag_basics/graph_rag.py`: Implementing GraphRAG concepts.
+
 ### Multimodal
 
 - `06_multimodal/basic_vision.py`: Basic image description using GPT-4o-mini.
