@@ -48,6 +48,12 @@ This document tracks the learning path and examples for consolidating knowledge 
 - `05_langgraph/time_travel.py`: Viewing, replaying, and forking state history.
 - `05_langgraph/subgraphs.py`: Modular architectures using subgraphs.
 
+### Deployment
+
+- `07_deployment/app.py`: FastAPI integration for LangGraph agents.
+- `07_deployment/Dockerfile`: Containerizing the agent application.
+- `07_deployment/docker-compose.yml`: Orchestrating the deployment.
+
 ### Multimodal
 
 - `06_multimodal/basic_vision.py`: Basic image description using GPT-4o-mini.
