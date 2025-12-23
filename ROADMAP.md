@@ -64,6 +64,11 @@ This document tracks the learning path and examples for consolidating knowledge 
 - `02_rag_basics/hybrid_search.py`: Combining vector and keyword search.
 - `02_rag_basics/graph_rag.py`: Implementing GraphRAG concepts.
 
+### Fine-tuning
+
+- `09_fine_tuning/prepare_data.py`: Preparing datasets for fine-tuning.
+- `09_fine_tuning/manage_job.py`: Starting and monitoring fine-tuning jobs.
+
 ### Multimodal
 
 - `06_multimodal/basic_vision.py`: Basic image description using GPT-4o-mini.
