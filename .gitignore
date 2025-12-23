@@ -1,0 +1,15 @@
+venv/
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.png
+*.md
+!ROADMAP.md
+!walkthrough.md
+!README.md
+chroma_db/
+faiss_index/
+graph.png
+graph.md
+06_multimodal/*.png

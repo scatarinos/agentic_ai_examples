@@ -1,0 +1,53 @@
+# Agentic AI Knowledge Consolidation Roadmap
+
+This document tracks the learning path and examples for consolidating knowledge on key Agentic AI topics.
+
+## Project Structure
+
+- `01_langchain/`: Basic and advanced LangChain examples.
+- `02_rag_basics/`: RAG concepts using LangChain and ChromaDB.
+- `03_vector_databases/`: Specific examples for ChromaDB and FAISS.
+- `04_llamaindex/`: LlamaIndex specific examples.
+- `05_langgraph/`: State-based agentic workflows.
+- `requirements.txt`: Project dependencies.
+- `.env`: Environment variables (API keys).
+
+## Completed Examples
+
+### LangChain
+
+- `01_langchain/basic_chain.py`: Simple LLM call.
+- `01_langchain/prompt_templates.py`: Using PromptTemplates and OutputParsers.
+- `01_langchain/agent_with_tools.py`: LangChain Agent with custom tools.
+- `01_langchain/modern_agent.py`: Modern LangChain 1.0 Agent using `create_agent`.
+- `01_langchain/agent_with_middleware.py`: Modern Agent with custom logging middleware.
+
+### Advanced RAG
+
+- `02_rag_basics/self_rag.py`: Self-RAG implementation using LangGraph.
+- `02_rag_basics/corrective_rag.py`: Corrective RAG (CRAG) implementation.
+
+### Vector Databases & RAG
+
+- `03_vector_databases/chroma_example.py`: Basic ChromaDB operations.
+- `03_vector_databases/faiss_example.py`: Basic FAISS operations.
+- `02_rag_basics/simple_rag.py`: A complete RAG pipeline.
+
+### LlamaIndex
+
+- `04_llamaindex/basic_query.py`: Loading data and querying.
+
+### LangGraph
+
+- `05_langgraph/simple_graph.py`: A basic state machine.
+- `05_langgraph/multi_agent_supervisor.py`: Multi-agent collaboration using a Supervisor pattern.
+- `05_langgraph/visualize_graph.py`: Example of how to visualize LangGraph graphs.
+
+### Multimodal
+
+- `06_multimodal/basic_vision.py`: Basic image description using GPT-4o-mini.
+- `06_multimodal/multimodal_rag.py`: Multi-modal RAG example using image summarization.
+
+## Future Expansions (Planned)
+
+- [ ] **CrewAI/AutoGen**: Integration examples.
