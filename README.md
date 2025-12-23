@@ -1,4 +1,4 @@
-# 🤖 Agentic AI Knowledge Consolidation
+# 🤖 Agentic AI Examples
 
 This repository is a comprehensive collection of examples and patterns for building state-of-the-art **Agentic AI** systems. It covers everything from basic LangChain calls to complex multi-agent architectures, advanced RAG techniques, and end-to-end applications.
 
@@ -33,8 +33,8 @@ This repository is a comprehensive collection of examples and patterns for build
 1. **Clone the repository**:
 
    ```bash
-   git clone <repository-url>
-   cd agentic_ai
+   git clone https://github.com/<your-username>/agentic_ai_examples.git
+   cd agentic_ai_examples
    ```
 
 2. **Create and activate a virtual environment**:
