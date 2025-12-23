@@ -45,6 +45,7 @@ This document tracks the learning path and examples for consolidating knowledge 
 - `05_langgraph/persistence_example.py`: Saving state across sessions using MemorySaver.
 - `05_langgraph/human_in_the_loop.py`: Interrupting the graph for user approval.
 - `05_langgraph/custom_reducers.py`: Complex state management with custom reducers.
+- `05_langgraph/time_travel.py`: Viewing, replaying, and forking state history.
 
 ### Multimodal
 
